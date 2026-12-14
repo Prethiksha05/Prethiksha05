@@ -36,19 +36,6 @@ B.E. CSE (AI & ML), Sri Sai Ram Engineering College, 2027
 | [**AI Negotiation Agent**](https://github.com/Prethiksha05/Technical-Interview-Project-AI-Negotiation-Agent) | Technical interview project | Python |
 | [**Sentinel Shield**](https://github.com/Prethiksha05/Sentinel-Shield) | Repository | JavaScript |
 
-## GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Prethiksha05&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=E6EDF3&icon_color=2F81F7" alt="GitHub stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Prethiksha05&layout=compact&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=E6EDF3" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Prethiksha05&hide_border=true&background=0D1117&ring=2F81F7&fire=2F81F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=2F81F7&sideLabels=E6EDF3&dates=8B949E" alt="GitHub streak" />
-
-<img width="100%" src="https://raw.githubusercontent.com/Prethiksha05/Prethiksha05/output/snake.svg" alt="Contribution snake" />
-
-</div>
-
 ## Connect With Me
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/prethikshaj/) or at prethiksha0512@gmail.com.
