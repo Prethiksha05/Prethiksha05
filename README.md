@@ -2,7 +2,7 @@
 
 **Autonomous Vehicle Systems | Perception, ADAS and Embedded Development**
 
-B.E. CSE (AI & ML), Sri Sai Ram Engineering College, 2027 · Vice-Captain, Sairam Zenith Motors
+B.E. CSE (AI & ML), Sri Sai Ram Engineering College, 2027 
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&size=18&duration=3000&pause=1200&color=2F81F7&width=600&height=35&lines=Computer+Vision+and+Deep+Learning;Autonomous+Systems+and+ADAS;Embedded+Systems+and+Linux" alt="Focus areas" />
 
